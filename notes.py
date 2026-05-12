@@ -1,1 +1,1 @@
-pritn("added new second file for git and github practise")
+print("added new second file for git and github practise")
